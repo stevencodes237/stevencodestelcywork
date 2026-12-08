@@ -1,0 +1,3 @@
+steven codes Activity Log
+
+I created the GitHub repository and added my partner as a collaborator. I created the initial index.html file, committed and pushed it to GitHub. I merged my partner's feature branch into the main branch and participated in the merge conflict exercise. I also contributed to the README and successfully pushed my changes.

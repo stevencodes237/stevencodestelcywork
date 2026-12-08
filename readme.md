@@ -5,8 +5,8 @@
 This project demonstrates collaboration using Git and GitHub. It contains an initial HTML page and a second page created using a feature branch.
 
 ## Contributors
-- Partner A: Your Name (@yourusername)
-- Partner B: Friend's Name (@friendusername)
+- Partner A: Your Name (@stevencodes237)
+- Partner B: Friend's Name (@fanwongtelcy-oss)
 
 ## How to clone this project
 
